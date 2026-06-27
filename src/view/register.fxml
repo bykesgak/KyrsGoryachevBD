@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.RegisterController"
+            prefWidth="900"
+            prefHeight="600">
+
+    <center>
+
+        <VBox alignment="CENTER"
+              spacing="20"
+              maxWidth="350"
+              style="-fx-alignment: CENTER;">
+
+            <padding>
+                <Insets top="40" right="40" bottom="40" left="40"/>
+            </padding>
+
+            <Label text="Регистрация"
+                   style="-fx-font-size:30; -fx-font-weight:bold; -fx-text-fill:#1e293b;"/>
+
+            <Label text="Создайте учетную запись"
+                   style="-fx-font-size:16; -fx-text-fill:#718096;"/>
+
+            <TextField fx:id="loginField"
+                       promptText="Логин"
+                       style="-fx-background-radius:10; -fx-border-radius:10;"/>
+
+            <PasswordField fx:id="passwordField"
+                           promptText="Пароль"
+                           style="-fx-background-radius:10; -fx-border-radius:10;"/>
+
+            <Button text="Создать пользователя"
+                    maxWidth="Infinity"
+                    styleClass="button"
+                    onAction="#register"/>
+
+            <Button text="Назад"
+                    maxWidth="Infinity"
+                    styleClass="secondary-button"
+                    onAction="#back"/>
+
+            <Label fx:id="messageLabel"
+                   style="-fx-text-fill:#e53e3e; -fx-font-size:13;"/>
+
+        </VBox>
+
+    </center>
+
+</BorderPane>

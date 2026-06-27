@@ -1,0 +1,263 @@
+/* ===========================
+   ОСНОВНОЕ ОКНО
+   =========================== */
+
+.root {
+    -fx-font-family: "Inter", "Roboto", "Segoe UI", sans-serif;
+    -fx-background-color: #f8fafc;
+}
+
+/* Верхняя панель */
+
+.tool-bar {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10 20;
+}
+
+.label {
+    -fx-text-fill: #334155;
+}
+
+/* Левое меню */
+
+.vbox {
+    -fx-background-color: white;
+}
+
+.separator {
+    -fx-padding: 5;
+}
+
+/* ===========================
+   КРАСИВЫЕ КНОПКИ
+   =========================== */
+
+.button {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 10 24;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 15, 0, 0, 0);
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 20, 0, 0, 0);
+    -fx-translate-y: -2px;
+}
+
+.button:pressed {
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 10, 0, 0, 0);
+    -fx-translate-y: 0;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+    -fx-cursor: not-allowed;
+}
+
+/* Вторичная кнопка */
+.secondary-button {
+    -fx-background-color: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 10 24;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(72, 187, 120, 0.4), 15, 0, 0, 0);
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.secondary-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(72, 187, 120, 0.6), 20, 0, 0, 0);
+    -fx-translate-y: -2px;
+}
+
+.secondary-button:pressed {
+    -fx-effect: dropshadow(gaussian, rgba(72, 187, 120, 0.3), 10, 0, 0, 0);
+    -fx-translate-y: 0;
+}
+
+/* Опасная кнопка */
+.danger-button {
+    -fx-background-color: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 10 24;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(245, 101, 101, 0.4), 15, 0, 0, 0);
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.danger-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(245, 101, 101, 0.6), 20, 0, 0, 0);
+    -fx-translate-y: -2px;
+}
+
+.danger-button:pressed {
+    -fx-effect: dropshadow(gaussian, rgba(245, 101, 101, 0.3), 10, 0, 0, 0);
+    -fx-translate-y: 0;
+}
+
+/* Кнопка выхода */
+.logout-button {
+    -fx-background-color: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 10 24;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(245, 101, 101, 0.4), 15, 0, 0, 0);
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logout-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(245, 101, 101, 0.6), 20, 0, 0, 0);
+    -fx-translate-y: -2px;
+}
+
+/* ===========================
+   БОКОВОЕ МЕНЮ
+   =========================== */
+
+.vbox > .button,
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #475569;
+    -fx-alignment: CENTER_LEFT;
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+    -fx-padding: 12 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0), 0, 0, 0, 0);
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.vbox > .button:hover,
+.sidebar-button:hover {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 10, 0, 0, 0);
+    -fx-translate-x: 5;
+}
+
+.vbox > .button:pressed,
+.sidebar-button:pressed {
+    -fx-background-color: linear-gradient(135deg, #5a67d8 0%, #4c51bf 100%);
+    -fx-translate-x: 0;
+}
+
+/* ===========================
+   TABLE VIEW
+   =========================== */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #e2e8f0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 10, 0, 0, 0);
+}
+
+.table-view .column-header {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+}
+
+.table-row-cell {
+    -fx-cell-size: 40;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #f7fafc;
+}
+
+/* ===========================
+   TEXTFIELD
+   =========================== */
+
+.text-field {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #cbd5e1;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.03), 5, 0, 0, 0);
+    -fx-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-field:focused {
+    -fx-border-color: #667eea;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 8, 0, 0, 0);
+}
+
+/* ===========================
+   DIALOG
+   =========================== */
+
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 20, 0, 0, 0);
+}
+
+.dialog-pane .button {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* ===========================
+   SCROLL
+   =========================== */
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-padding: 5;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: rgba(102, 126, 234, 0.4);
+    -fx-background-radius: 10;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+/* ===========================
+   ЗАГОЛОВКИ
+   =========================== */
+
+.title {
+    -fx-font-size: 26px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1e293b;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #718096;
+}
