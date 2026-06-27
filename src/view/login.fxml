@@ -7,14 +7,14 @@
 <BorderPane xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml"
             fx:controller="controller.LoginController"
-            prefWidth="900"
-            prefHeight="600">
+            prefWidth="600"
+            prefHeight="500">
 
     <center>
 
         <VBox alignment="CENTER"
               spacing="20"
-              maxWidth="350"
+              maxWidth="500"
               style="-fx-alignment: CENTER;">
 
             <padding>
@@ -22,17 +22,19 @@
             </padding>
 
             <Label text="Курсы повышения квалификации"
-                   style="-fx-font-size:30; -fx-font-weight:bold; -fx-text-fill:#1e293b;"/>
+                   style="-fx-font-size:24; -fx-font-weight:bold; -fx-text-fill:#1e293b;"/>
 
             <Label text="Авторизация"
-                   style="-fx-font-size:16; -fx-text-fill:#718096;"/>
+                   style="-fx-font-size:14; -fx-text-fill:#718096;"/>
 
             <TextField fx:id="loginField"
                        promptText="Логин"
+                       maxWidth="Infinity"
                        style="-fx-background-radius:10; -fx-border-radius:10;"/>
 
             <PasswordField fx:id="passwordField"
                            promptText="Пароль"
+                           maxWidth="Infinity"
                            style="-fx-background-radius:10; -fx-border-radius:10;"/>
 
             <Button text="Войти"
